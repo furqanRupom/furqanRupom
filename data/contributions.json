@@ -1,51 +1,12 @@
 {
   "username": "furqanRupom",
-  "generated_at": "2026-12-05T20:51:37.181289+00:00Z",
-  "total_contributions": 455,
-  "current_streak": 174,
-  "longest_streak": 174,
+  "generated_at": "2026-12-06T20:54:11.262533+00:00Z",
+  "total_contributions": 449,
+  "current_streak": 175,
+  "longest_streak": 175,
   "best_day": "2025-12-25",
   "best_day_count": 4,
   "weeks": [
-    {
-      "days": [
-        {
-          "date": "2025-11-30",
-          "count": 1,
-          "level": 1
-        },
-        {
-          "date": "2025-12-01",
-          "count": 1,
-          "level": 1
-        },
-        {
-          "date": "2025-12-02",
-          "count": 1,
-          "level": 1
-        },
-        {
-          "date": "2025-12-03",
-          "count": 1,
-          "level": 1
-        },
-        {
-          "date": "2025-12-04",
-          "count": 1,
-          "level": 1
-        },
-        {
-          "date": "2025-12-05",
-          "count": 1,
-          "level": 1
-        },
-        {
-          "date": "2025-12-06",
-          "count": 1,
-          "level": 1
-        }
-      ]
-    },
     {
       "days": [
         {
@@ -2069,6 +2030,15 @@
         },
         {
           "date": "2026-12-05",
+          "count": 1,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "days": [
+        {
+          "date": "2026-12-06",
           "count": 1,
           "level": 1
         }
