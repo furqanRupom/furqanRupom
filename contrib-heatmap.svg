@@ -408,7 +408,7 @@
   <text x="20.0" y="188" class="hm-stat-label">Total</text>
   <text x="20.0" y="206" class="hm-stat-value">465</text>
   <text x="225.0" y="188" class="hm-stat-label">Current Streak</text>
-  <text x="225.0" y="206" class="hm-stat-value">1d</text>
+  <text x="225.0" y="206" class="hm-stat-value">0d</text>
   <text x="430.0" y="188" class="hm-stat-label">Longest Streak</text>
   <text x="430.0" y="206" class="hm-stat-value">194d</text>
   <text x="635.0" y="188" class="hm-stat-label">Best Day</text>
